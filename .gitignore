@@ -1,0 +1,23 @@
+# виртуальное окружение
+venv/
+.venv/
+
+# PyCharm
+.idea/
+
+# Python кеш
+__pycache__/
+*.pyc
+
+# env файлы
+.env
+
+# Django (если есть)
+db.sqlite3
+
+# logs
+logs/
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
